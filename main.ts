@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync, readdirSync } from "fs";
+import { readdirSync, readFileSync, writeFileSync } from "fs";
 const input = process.env.MAKEFUN_INPUT_DIR || "/input";
 const output = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 const name = readdirSync(input).filter((file) => file.endsWith(".in"))[0];
